@@ -1,41 +1,8 @@
 {
   "version": 1,
   "source": "fmv_voley",
-  "generated_at": "2026-11-29T15:56:15-03:00",
+  "generated_at": "2026-11-30T00:49:28-03:00",
   "club": "PEDRO ECHAGUE",
   "club_id_fmv": 420,
-  "partidos": [
-    {
-      "source": "fmv_voley",
-      "external_id": "242280",
-      "fecha": "2026-11-29",
-      "hora": "17:00",
-      "categoria": "Sub 18",
-      "tira": "Nivel D",
-      "equipo": "Sub 18 ECHAGÜE",
-      "rival": "SGREGOR B",
-      "localia": "Local",
-      "direccion": "CANCHA ECHAGÜE Y SECRETARIA: Portela 836, Capital Federal",
-      "espacio": "Cancha 2",
-      "venue": "ECHAGÜE #1",
-      "numero_partido": 748328,
-      "status_label": "Programado"
-    },
-    {
-      "source": "fmv_voley",
-      "external_id": "242808",
-      "fecha": "2026-11-29",
-      "hora": "18:30",
-      "categoria": "Sub 21",
-      "tira": "Nivel D",
-      "equipo": "Sub 21 ECHAGÜE",
-      "rival": "SGREGOR B",
-      "localia": "Local",
-      "direccion": "CANCHA ECHAGÜE Y SECRETARIA: Portela 836, Capital Federal",
-      "espacio": "Cancha 2",
-      "venue": "ECHAGÜE #1",
-      "numero_partido": 749328,
-      "status_label": "Programado"
-    }
-  ]
+  "partidos": []
 }
